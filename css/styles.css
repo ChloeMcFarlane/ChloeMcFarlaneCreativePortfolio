@@ -151,9 +151,8 @@
   
   nav.main-nav.scrolled {
     padding: 1.6rem 3.2rem;
-    background: rgba(250, 245, 240, 0.92);
-    backdrop-filter: blur(12px);
-    border-bottom: 1px solid rgba(170, 103, 84, 0.1);
+    background: #ffd9da43;
+    backdrop-filter: blur(15px);
   }
   
   .nav-logo {
@@ -196,13 +195,13 @@
   
   .nav-links {
     display: flex;
-    gap: 4rem;
+    gap: 5.5rem;
     list-style: none;
   }
   
   .nav-links a {
     font-size: 0.9rem;
-    letter-spacing: 0.2em;
+    letter-spacing: 0.6em;
     text-transform: uppercase;
     color: var(--mid);
     text-decoration: none;
@@ -474,7 +473,8 @@
   }
   
   .section-title em {
-    font-style: italic;
+    font-style: normal;
+    letter-spacing: -5px;
     color: var(--deep);
   }
   
@@ -521,7 +521,7 @@
     font-style: italic;
     font-size: 18rem;
     color: transparent;
-    -webkit-text-stroke: 1px rgba(245, 230, 209, 0.06);
+    -webkit-text-stroke: 1px rgba(245, 230, 209, 0.3);
     bottom: -3rem;
     left: -1rem;
     line-height: 0.8;

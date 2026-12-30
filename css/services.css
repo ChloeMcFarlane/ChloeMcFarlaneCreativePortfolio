@@ -18,7 +18,10 @@
    .svc-section#custom   { background: var(--blush); }
    .svc-section#platforms { background: var(--rose); }
    .svc-section { padding-top: 8rem; padding-bottom: 8rem; }
-   .svc-section .section-label { margin-bottom: 3.2rem; }
+   .svc-section .section-label { margin-bottom: 3.2rem; letter-spacing: 10px;}
+
+   /* CTAs */
+
    
    /* ---- Service container ---- */
    .svc-card {
@@ -121,7 +124,7 @@
    /* ---- Approach ---- */
    .svc-approach { background: var(--paper); }
    .svc-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
-   .svc-col { padding: 4rem; border: 1px solid rgba(110, 46, 52, .2); }
+   .svc-col { padding: 4rem; border: 4px dotted rgba(110, 46, 52, .2); }
    .svc-col h3 {
      font-family: 'Playfair Display', serif;
      font-weight: 700; font-size: 2.8rem; letter-spacing: -.02em;
